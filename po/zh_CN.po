@@ -1,0 +1,51 @@
+#
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Spider"
+msgstr "蜘蛛"
+
+msgid "Statistics"
+msgstr "统计"
+
+msgid "Options"
+msgstr "选项"
+
+msgid "Undo"
+msgstr "撤销"
+
+msgid "Hint"
+msgstr "提示"
+
+msgid "Restart"
+msgstr "重新开始"
+
+msgid "Moves"
+msgstr "步数"
+
+msgid "Card Size"
+msgstr "卡牌大小"
+
+msgid "Full screen"
+msgstr "全屏"
+
+msgid "Auto scaling"
+msgstr "自动缩放"
+
+msgid "Score"
+msgstr "得分"
+
+msgid "Time"
+msgstr "时间"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "No"
+msgstr "否"
+
+msgid "Cancel"
+msgstr "取消"
